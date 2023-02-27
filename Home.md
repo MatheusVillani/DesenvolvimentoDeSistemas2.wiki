@@ -45,10 +45,4 @@ O cliente acessa o aplicativo, preencherá o cadastro informando nome, CPF, e en
 ## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
        
 
-![image](https://user-images.githubusercontent.com/106080390/221681707-17d71762-4620-4289-9692-e438684958ae.png)
-
-
-
-
-
-
+![casosdeuso](https://user-images.githubusercontent.com/106080390/221693539-a3078c42-2ccb-4807-b62f-c6008f8610b6.JPG)
