@@ -34,8 +34,11 @@ Os clientes são todas aqueles que desejam comprar móveis para casa, e desejam 
 
 
 ## 2. Descrever os casos de uso de forma resumida;
+
 O cliente acessa o aplicativo, preencherá o cadastro informando nome, CPF, e endereço. O sistema apresenta as opções com as quais o usuário pode interagir. Ao clicar na câmera o usuário depois de fotografar o ambiente o sistema pedirá para que ele escolha o que deseja fazer (projetar piso, cor ou móvel), caso o usuário tire foto de um remédio o sistema retornará com o nome do remédio, onde pode ser comprado, e para que é indicado.
 A empresa que quiser catalogar seus produtos deverá acessar o aplicativo, cadastrar a empresa, informando CNPJ, endereço e tipo da empresa (farmacêutica ou de construção) quantidade de produtos que serão catalogados, o sistema apresenta as opções que a empresa pode interagir (cadastrar móveis, cadastrar pisos ou remédios).
 
 
 
+
+![a](https://user-images.githubusercontent.com/106080390/221676773-22cba834-76ec-45ad-9803-eeb8783512a1.JPG)
