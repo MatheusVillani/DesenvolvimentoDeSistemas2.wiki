@@ -39,13 +39,14 @@ O cliente acessa o aplicativo, preencherá o cadastro informando nome, CPF, e en
 
 ## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
-![diag](https://user-images.githubusercontent.com/106080390/221692956-fae30c07-c4bd-4ece-9173-24a774cf3d28.JPG)
+![diagra](https://user-images.githubusercontent.com/106080390/221693182-ba921365-c608-46c7-b0c3-7d884d6d3324.JPG)
 
 
 ## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
        
 
 ![image](https://user-images.githubusercontent.com/106080390/221681707-17d71762-4620-4289-9692-e438684958ae.png)
+
 
 
 
