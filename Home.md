@@ -42,3 +42,13 @@ A empresa que quiser catalogar seus produtos deverá acessar o aplicativo, cadas
 
 
 ![a](https://user-images.githubusercontent.com/106080390/221676773-22cba834-76ec-45ad-9803-eeb8783512a1.JPG)
+
+
+
+kkkkkkkk
+k
+
+kk
+
+k
+k
