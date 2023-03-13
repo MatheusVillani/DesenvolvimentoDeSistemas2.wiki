@@ -22,25 +22,25 @@ Utilizamos um padrão de analise sobre E-commerce e outro sobre processamento de
 
 
 
-Página de login do usuário caso já esteja cadastrado
+### Página de login do usuário caso já esteja cadastrado
 ![app2](https://user-images.githubusercontent.com/106080390/224799266-9da780ad-a1b7-4a5e-9579-009a1b0a3083.JPG)
 
 
 
-Página de registro do cliente (Email, nome, endereço e senha )
+### Página de registro do cliente (Email, nome, endereço e senha )
 ![app3](https://user-images.githubusercontent.com/106080390/224799657-19d6d0d4-465e-4ece-93a2-84114dd20a77.JPG)
 
 
-Página de cadastro da empresa( Email, nome da empresa, endereço físico e virtual, CNPJ e senha)
+### Página de cadastro da empresa( Email, nome da empresa, endereço físico e virtual, CNPJ e senha)
 ![app4](https://user-images.githubusercontent.com/106080390/224799792-57e80df8-5c60-4d99-8280-8e9adaf2d054.JPG)
 
 
 
 
-Todas páginas do app ( depois de efetuado o login) contém um MENU na parte inferior, isso possibilita com que o usuário navegue entre as páginas rapidamente
+### Todas páginas do app ( depois de efetuado o login) contém um MENU na parte inferior, isso possibilita com que o usuário navegue entre as páginas rapidamente
 Menu principal do app.
  
-É apresentado os itens mais populares, ferramanta de busca de todos os itens disponíveis, e filtro para a seleção de somente armários, sofás ou cadeiras
+### É apresentado os itens mais populares, ferramanta de busca de todos os itens disponíveis, e filtro para a seleção de somente armários, sofás ou cadeiras
 ![app5](https://user-images.githubusercontent.com/106080390/224799881-468db321-248d-4782-a79f-d55872859546.JPG)
 
 
@@ -49,14 +49,14 @@ Menu principal do app.
 
 Meu carrinho
 
-Página em que se encontra os produtos escolhidos pelo usuário e o total da compra. Nessa página o usuário pode selecionar para projetar  o móvel escolhido, sendo redirecionando para a câmera, ou deletar o móvel do carrinho
+### Página em que se encontra os produtos escolhidos pelo usuário e o total da compra. Nessa página o usuário pode selecionar para projetar  o móvel escolhido, sendo redirecionando para a câmera, ou deletar o móvel do carrinho
 ![app6](https://user-images.githubusercontent.com/106080390/224799990-27d2df9e-aa34-47fa-8197-336ab408ddcf.JPG)
 
 
 
 Câmera
 
-É onde o usuário tirará as fotos do lugar em que deseja projetar o móvel desejado
+### É onde o usuário tirará as fotos do lugar em que deseja projetar o móvel desejado
 ![app7](https://user-images.githubusercontent.com/106080390/224800255-009ac416-894d-4775-b7b8-a307b3f302bc.JPG)
 
 
@@ -68,13 +68,13 @@ Câmera
 
 Catalogar Produto
 
-Página destinada para empresas interessadas em catalogar seus produtos, deverá ser preenchido o formulário (Categoria do produto, dimensões, preço, descrição e a foto do produto)
+### Página destinada para empresas interessadas em catalogar seus produtos, deverá ser preenchido o formulário (Categoria do produto, dimensões, preço, descrição e a foto do produto)
 ![app8](https://user-images.githubusercontent.com/106080390/224800385-ca220a13-7e79-49d6-a283-c7c3e7387d03.JPG)
 
 
 Projetar Móvel
 
-Página responsável pela confirmação  e resultado da projeção
+### Página responsável pela confirmação  e resultado da projeção
 ![app9](https://user-images.githubusercontent.com/106080390/224800445-aac1cd56-9f0c-4354-af11-48b14f96c28a.JPG)
 
 
