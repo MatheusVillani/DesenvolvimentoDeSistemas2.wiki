@@ -28,7 +28,7 @@ Utilizamos um padrão de analise sobre E-commerce e outro sobre processamento de
 
 ![app2](https://user-images.githubusercontent.com/106080390/224799266-9da780ad-a1b7-4a5e-9579-009a1b0a3083.JPG)
 ![app3](https://user-images.githubusercontent.com/106080390/224799279-7096362b-a407-40c6-bf89-eac8b0af5f9d.JPG)
-![app4](https://user-images.githubusercontent.com/106080390/224799286-dcd1ea72-5d67-41
+
 ![app9](https://user-images.githubusercontent.com/106080390/224799331-a56445a7-274c-46de-973f-f9a8d3d4ef80.JPG)
 
 ![app8](https://user-images.githubusercontent.com/106080390/224799318-872dbc52-cc44-4a3f-84c3-9c682f9f7bfb.JPG)
@@ -39,3 +39,5 @@ Utilizamos um padrão de analise sobre E-commerce e outro sobre processamento de
 -b43d-
 ![app5](https://user-images.githubusercontent.com/106080390/224799293-98c7c239-b4fc-4a4d-8e64-4fdcd3775c6c.JPG)
 04a73944d8c9.JPG)
+
+![app4](https://user-images.githubusercontent.com/106080390/224799464-cf31d5fd-e0a9-4506-a496-e22a16852c8a.JPG)
