@@ -42,8 +42,7 @@ Selecionando comprar será aberta uma aba de móveis disponíveis em lojas parce
 
 ## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
-![diagra](https://user-images.githubusercontent.com/106080390/221693182-ba921365-c608-46c7-b0c3-7d884d6d3324.JPG)
-
+[especificacao_caso_de_uso.pdf](https://github.com/MatheusVillani/DesenvolvimentoDeSistemas2/files/10952867/especificacao_caso_de_uso.pdf)
 
 ## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
        
