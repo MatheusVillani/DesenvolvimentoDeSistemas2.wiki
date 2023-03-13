@@ -17,4 +17,4 @@ Utilizamos um padrão de analise sobre E-commerce e outro sobre processamento de
 ### 3. Façam essa atividade utilizando a ferramenta Figma;
 ### 4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
 
-[WIREFRAME COM COMENTÁRIO](https://www.figma.com/proto/DiKP0S7q9iD3q102C3Prb5/AppMoveis?node-id=5%3A184&scaling=scale-down&page-id=0%3A1&starting-point-node-id=5%3A184)
+[WIREFRAME INTERATIVO COM COMENTÁRIO](https://www.figma.com/proto/DiKP0S7q9iD3q102C3Prb5/AppMoveis?node-id=5%3A184&scaling=scale-down&page-id=0%3A1&starting-point-node-id=5%3A184)
