@@ -22,22 +22,63 @@ Utilizamos um padrão de analise sobre E-commerce e outro sobre processamento de
 
 
 
+Página de login do usuário caso já esteja cadastrado
+![app2](https://user-images.githubusercontent.com/106080390/224799266-9da780ad-a1b7-4a5e-9579-009a1b0a3083.JPG)
+
+
+
+Página de registro do cliente (Email, nome, endereço e senha )
+![app3](https://user-images.githubusercontent.com/106080390/224799657-19d6d0d4-465e-4ece-93a2-84114dd20a77.JPG)
+
+
+Página de cadastro da empresa( Email, nome da empresa, endereço físico e virtual, CNPJ e senha)
+![app4](https://user-images.githubusercontent.com/106080390/224799792-57e80df8-5c60-4d99-8280-8e9adaf2d054.JPG)
+
+
+
+
+Todas páginas do app ( depois de efetuado o login) contém um MENU na parte inferior, isso possibilita com que o usuário navegue entre as páginas rapidamente
+Menu principal do app.
+ 
+É apresentado os itens mais populares, ferramanta de busca de todos os itens disponíveis, e filtro para a seleção de somente armários, sofás ou cadeiras
+![app5](https://user-images.githubusercontent.com/106080390/224799881-468db321-248d-4782-a79f-d55872859546.JPG)
+
+
+
+
+
+Meu carrinho
+
+Página em que se encontra os produtos escolhidos pelo usuário e o total da compra. Nessa página o usuário pode selecionar para projetar  o móvel escolhido, sendo redirecionando para a câmera, ou deletar o móvel do carrinho
+![app6](https://user-images.githubusercontent.com/106080390/224799990-27d2df9e-aa34-47fa-8197-336ab408ddcf.JPG)
+
+
+
+Câmera
+
+É onde o usuário tirará as fotos do lugar em que deseja projetar o móvel desejado
+![app7](https://user-images.githubusercontent.com/106080390/224800255-009ac416-894d-4775-b7b8-a307b3f302bc.JPG)
+
+
+
+
+
+
+
+
+Catalogar Produto
+
+Página destinada para empresas interessadas em catalogar seus produtos, deverá ser preenchido o formulário (Categoria do produto, dimensões, preço, descrição e a foto do produto)
+![app8](https://user-images.githubusercontent.com/106080390/224800385-ca220a13-7e79-49d6-a283-c7c3e7387d03.JPG)
+
+
+Projetar Móvel
+
+Página responsável pela confirmação  e resultado da projeção
+![app9](https://user-images.githubusercontent.com/106080390/224800445-aac1cd56-9f0c-4354-af11-48b14f96c28a.JPG)
+
+
+
+
 
 [WIREFRAME INTERATIVO COM COMENTÁRIO](https://www.figma.com/proto/DiKP0S7q9iD3q102C3Prb5/AppMoveis?node-id=5%3A184&scaling=scale-down&page-id=0%3A1&starting-point-node-id=5%3A184)
-
-
-![app2](https://user-images.githubusercontent.com/106080390/224799266-9da780ad-a1b7-4a5e-9579-009a1b0a3083.JPG)
-![app3](https://user-images.githubusercontent.com/106080390/224799279-7096362b-a407-40c6-bf89-eac8b0af5f9d.JPG)
-
-![app9](https://user-images.githubusercontent.com/106080390/224799331-a56445a7-274c-46de-973f-f9a8d3d4ef80.JPG)
-
-![app8](https://user-images.githubusercontent.com/106080390/224799318-872dbc52-cc44-4a3f-84c3-9c682f9f7bfb.JPG)
-
-![app7](https://user-images.githubusercontent.com/106080390/224799308-f0b745a4-e83f-4da4-9a05-4a7f6f7890be.JPG)
-
-![app6](https://user-images.githubusercontent.com/106080390/224799300-b43aff55-17e6-4335-90a3-743e098114ec.JPG)
--b43d-
-![app5](https://user-images.githubusercontent.com/106080390/224799293-98c7c239-b4fc-4a4d-8e64-4fdcd3775c6c.JPG)
-04a73944d8c9.JPG)
-
-![app4](https://user-images.githubusercontent.com/106080390/224799464-cf31d5fd-e0a9-4506-a496-e22a16852c8a.JPG)
