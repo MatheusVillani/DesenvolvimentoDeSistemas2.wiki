@@ -27,7 +27,7 @@ Utilizamos um padrão de analise sobre E-commerce e outro sobre processamento de
 #
 #
 
-### 2. Página de login do usuário (caso já esteja cadastrado).
+### 2. Página de login do usuário (caso já esteja cadastrado) onde deve colocar seu email e senha.
 ![app2](https://user-images.githubusercontent.com/106080390/224799266-9da780ad-a1b7-4a5e-9579-009a1b0a3083.JPG)
 
 #
@@ -40,7 +40,7 @@ Utilizamos um padrão de analise sobre E-commerce e outro sobre processamento de
 #
 #
 
-### 4. Página de cadastro da empresa (Email, nome da empresa, endereço físico e virtual, CNPJ e senha).
+### 4. Página de registro da empresa (Email, nome da empresa, endereço físico e virtual, CNPJ e senha).
 ![app4](https://user-images.githubusercontent.com/106080390/224799792-57e80df8-5c60-4d99-8280-8e9adaf2d054.JPG)
 
 #
@@ -81,7 +81,7 @@ Utilizamos um padrão de analise sobre E-commerce e outro sobre processamento de
 
 
 
-###**Catalogar Produto**
+### **Catalogar Produto**
 
 ### Página destinada para empresas interessadas em catalogar seus produtos, deverá ser preenchido o formulário (Categoria do produto, dimensões, preço, descrição e a foto do produto)
 ![app8](https://user-images.githubusercontent.com/106080390/224800385-ca220a13-7e79-49d6-a283-c7c3e7387d03.JPG)
@@ -91,7 +91,7 @@ Utilizamos um padrão de analise sobre E-commerce e outro sobre processamento de
 #
 
 ### **Projetar Móvel**
- ### Página responsável pela confirmação  e resultado da projeção
+### Página responsável pela confirmação  e resultado da projeção
 ![app9](https://user-images.githubusercontent.com/106080390/224800445-aac1cd56-9f0c-4354-af11-48b14f96c28a.JPG)
 
 
