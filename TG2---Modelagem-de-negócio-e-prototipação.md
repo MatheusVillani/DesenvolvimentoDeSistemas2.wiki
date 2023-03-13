@@ -20,27 +20,27 @@ Utilizamos um padrão de analise sobre E-commerce e outro sobre processamento de
 #
 #
 
-### Página em que o usuário seleciona se deseja logar ( caso esteja cadastrado) ou fazer cadastro como empresa ou cliente
+### 1. Página em que o usuário seleciona se deseja logar ( caso já esteja cadastrado) ou fazer cadastro como empresa ou cliente.
 ![app1](https://user-images.githubusercontent.com/106080390/224799018-50d16908-3b1a-47b1-947f-2646f3166241.JPG)
 
 #
 #
 #
 
-### Página de login do usuário caso já esteja cadastrado
+### 2. Página de login do usuário (caso já esteja cadastrado).
 ![app2](https://user-images.githubusercontent.com/106080390/224799266-9da780ad-a1b7-4a5e-9579-009a1b0a3083.JPG)
 
 #
 #
 #
 
-### Página de registro do cliente (Email, nome, endereço e senha )
+### 3. Página de registro do cliente (Email, nome, endereço e senha ).
 ![app3](https://user-images.githubusercontent.com/106080390/224799657-19d6d0d4-465e-4ece-93a2-84114dd20a77.JPG)
 #
 #
 #
 
-### Página de cadastro da empresa( Email, nome da empresa, endereço físico e virtual, CNPJ e senha)
+### 4. Página de cadastro da empresa (Email, nome da empresa, endereço físico e virtual, CNPJ e senha).
 ![app4](https://user-images.githubusercontent.com/106080390/224799792-57e80df8-5c60-4d99-8280-8e9adaf2d054.JPG)
 
 #
@@ -48,7 +48,7 @@ Utilizamos um padrão de analise sobre E-commerce e outro sobre processamento de
 #
 
 
-### Todas páginas do app ( depois de efetuado o login) contém um MENU na parte inferior, isso possibilita com que o usuário navegue entre as páginas rapidamente
+### 5. Todas as páginas do app ( depois de efetuado o login) contêm um MENU na parte inferior, isso possibilita com que o usuário navegue entre as páginas rapidamente
 ### **Menu principal do app**. É apresentado os itens mais populares, ferramanta de busca de todos os itens disponíveis, e filtro para a seleção de somente armários, sofás ou cadeiras
 ![app5](https://user-images.githubusercontent.com/106080390/224799881-468db321-248d-4782-a79f-d55872859546.JPG)
 
