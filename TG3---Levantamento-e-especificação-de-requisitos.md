@@ -5,29 +5,29 @@
 #
 **Nosso sistema de projeção e compra de móveis necessita dos seguintes requisitos:**
 #### Requisitos Funcionais ####
-O usuário seleciona uma imagem ou tira uma foto a qual deseja projetar o móvel.
+* O usuário seleciona uma imagem ou tira uma foto a qual deseja projetar o móvel.
 
-O usuário seleciona o modelo desejado.
+* O usuário seleciona o modelo desejado.
 
-O usuário visualiza o resultado da projeção e escolhe se deseja editar o modelo ou manter.
+* O usuário visualiza o resultado da projeção e escolhe se deseja editar o modelo ou manter.
 
-O usuário solicita o salvamento da imagem.
+* O usuário solicita o salvamento da imagem.
 
-O usuário seleciona se deseja comprar o móvel escolhido.
+* O usuário seleciona se deseja comprar o móvel escolhido.
 
-A loja deve cadastrar e atualizar os produtos disponíveis.
+* A loja deve cadastrar e atualizar os produtos disponíveis.
 #
-O sistema carrega a lista de modelos disponíveis.
+* O sistema carrega a lista de modelos disponíveis.
 
-O sistema deve possibilitar a edição do modelo.
+* O sistema deve possibilitar a edição do modelo.
 
-O sistema deve permitir a pré-visualização do móvel.
+* O sistema deve permitir a pré-visualização do móvel.
 
-O sistema deve gravar a imagem modificada.
+* O sistema deve gravar a imagem modificada.
 
-O sistema deve registrar o controle do estoque.
+* O sistema deve registrar o controle do estoque.
 
-O sistema deve emitir a nota fiscal caso seja realizada uma compra.
+* O sistema deve emitir a nota fiscal caso seja realizada uma compra.
 #
 #### Requisitos Não Funcionais ####
 **Usabilidade**
