@@ -47,18 +47,11 @@
 * O sistema deve ser capaz de suportar um grande número de usuários.
 * O sistema deve gerenciar com facilidade uma grande quantia de dados.
 * O sistema deve estar disponível 24hrs.
-
-**Confiabilidade**
-* O pagamento pelo sistema deve ser seguro e confiável.
-* O sistema deve ser atualizado no mínimo a cada ano.
 #
 # Especificação de requisitos:
 
 ### 1. Os requisitos do sistema devem ser formalizados em uma especificação de requisitos;
 ### 2. O template das especificações suplementares pode ser utilizado para construir a especificação;
-
-
-
 
 
 
