@@ -109,7 +109,8 @@ Especificação suplementar do sistema, visando o entendimento e suas funcionali
 | 4  | Regra de negócios:<br/> Se o CPF não tiver restrições e a operadora indicar que o cartão tem limite disponível, liberar a compra. | Baixa. Esta regra nunca deve ser alterada. |
 | 5  | Regra de negócios:<br/> Se a peça pesar entre 999,9 Kg e 1000kg será realizada uma entrega especial para o local desejado do comprador | Alta. Esta regra pode ser alterada caso a loja decida adotar outro método de entrega. |
 #
-
+[especificacao_complementar_TG3.docx](https://github.com/MatheusVillani/DesenvolvimentoDeSistemas2/files/11009342/especificacao_complementar_TG3.docx)
+#
 
 
 
