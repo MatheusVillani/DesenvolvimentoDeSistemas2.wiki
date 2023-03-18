@@ -51,6 +51,11 @@
 **Confiabilidade**
 * O pagamento pelo sistema deve ser seguro e confiável.
 * O sistema deve ser atualizado no mínimo a cada ano.
+#
+# Especificação de requisitos:
+
+### 1. Os requisitos do sistema devem ser formalizados em uma especificação de requisitos;
+### 2. O template das especificações suplementares pode ser utilizado para construir a especificação;
 
 
 
