@@ -52,6 +52,9 @@
 
 ### 1. Os requisitos do sistema devem ser formalizados em uma especificação de requisitos;
 ### 2. O template das especificações suplementares pode ser utilizado para construir a especificação;
+### 3. Crie uma seção para descrever os requisitos funcionais. Esses requisitos podem ser descritos utilizando casos de uso.
+### 4. Crie seções para descrever os requisitos não funcionais;
+
 
 | Versão  | Data | Descrição | Autor|
 | ------------- | ------------- | ------------ | ------------ |
@@ -98,10 +101,6 @@ Especificação suplementar do sistema, visando o entendimento e suas funcionali
 #
 [especificacao_complementar_TG3.docx](https://github.com/MatheusVillani/DesenvolvimentoDeSistemas2/files/11009257/especificacao_complementar_TG3.docx)
 #
-### 3. Crie uma seção para descrever os requisitos funcionais. Esses requisitos podem ser descritos utilizando casos de uso.
-
-#
-### 4. Crie seções para descrever os requisitos não funcionais;
 
 
 
