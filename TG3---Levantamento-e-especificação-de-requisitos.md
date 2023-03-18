@@ -53,10 +53,55 @@
 ### 1. Os requisitos do sistema devem ser formalizados em uma especificação de requisitos;
 ### 2. O template das especificações suplementares pode ser utilizado para construir a especificação;
 
+| Versão  | Data | Descrição | Autor|
+| ------------- | ------------- | ------------ | ------------ |
+| Minuta da concepção  | 18/03/2023  | Primeira minuta. A ser refinada, principalmente durante a elaboração. | Matheus Villani, Vitor Akira |
 
+**Introdução**
 
+Especificação suplementar do sistema, visando o entendimento e suas funcionalidades.
 
+**Segurança**
+* Os usuários devem confirmar o código que é mandado por e-mail todo mês.
+* Só é permitido a criação de uma conta por e-mail, CPF e CNPJ.
+* Na compra de qualquer produto é necessário repetir os documentos de registro.
 
+**Usabilidade**
+
+**Fatores Humanos**
+* O cliente será capaz de projetar o móvel desejado na foto desejada, dessa forma: 
+* Deverá haver a correção das cores de acordo com o daltonismo informado.
+* O texto deve ser facilmente visível dependendo de seu aparelho.
+* A interface deve ser fácil de usar com menus claros e instruções detalhadas para cada etapa do processo de compra.
+
+**O aplicativo é multiplataforma.**
+* É possível acessá-lo em dispositivos Android, IOS e Tablets.
+
+**Confiabilidade**
+
+**Disponibilidade**
+* Os servidores e base de dados do aplicativo devem mantê-lo disponível e atualizado frequentemente para que, assim, seja possível realizar buscas e obter dados atualizados.
+* O pagamento pelo sistema deve ser seguro e confiável.
+* O sistema deve funcionar 24 horas por dia e 7 dias na semana, quando existir o acesso à internet.
+
+**Segurança do armazenamento de dados**
+* As informações pessoais como CPF, nome e número do cartão ou endereço são restritos apenas ao próprio usuário.
+
+**Garantia no pagamento**
+* Garantia que será cobrado apenas o valor dos móveis escolhidos.
+* A nota fiscal de todos os móveis comprados será emitida.
+* Ao ocorrer falha no pagamento, o sistema deve sugerir outras formas ou a devolução do produto.
+
+**Desempenho**
+* No sistema, após escolhida a foto e o móvel que deseja projetar, a projeção deverá ser exibida em até 5 segundos.
+* A adição de algum móvel pelo usuário empresa terá tempo máximo de 3 segundos por móvel.
+#
+[especificacao_complementar_TG3.docx](https://github.com/MatheusVillani/DesenvolvimentoDeSistemas2/files/11009257/especificacao_complementar_TG3.docx)
+#
+### 3. Crie uma seção para descrever os requisitos funcionais. Esses requisitos podem ser descritos utilizando casos de uso.
+
+#
+### 4. Crie seções para descrever os requisitos não funcionais;
 
 
 
