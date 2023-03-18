@@ -54,6 +54,7 @@
 ### 2. O template das especificações suplementares pode ser utilizado para construir a especificação;
 ### 3. Crie uma seção para descrever os requisitos funcionais. Esses requisitos podem ser descritos utilizando casos de uso.
 ### 4. Crie seções para descrever os requisitos não funcionais;
+### 5. Crie uma seção para descrever regras de negócio.
 
 
 | Versão  | Data | Descrição | Autor|
@@ -98,8 +99,15 @@ Especificação suplementar do sistema, visando o entendimento e suas funcionali
 **Desempenho**
 * No sistema, após escolhida a foto e o móvel que deseja projetar, a projeção deverá ser exibida em até 5 segundos.
 * A adição de algum móvel pelo usuário empresa terá tempo máximo de 3 segundos por móvel.
-#
-[especificacao_complementar_TG3.docx](https://github.com/MatheusVillani/DesenvolvimentoDeSistemas2/files/11009257/especificacao_complementar_TG3.docx)
+
+**Regra de Negócio**
+| ID | Regra | Mutabilidade |
+| -- | ----- | ------------ |
+| 1  | Regras de negócios:<br/>O usuário só pode realizar negócios com o fornecedor da região. Ele também pode fazer compras de forma independente até uma determinada quantia. | Média. Está regra pode ser alterada caso a loja se responsabilize pelos processos |
+| 2  | Regra de negócios:<br/>A loja deve ser capaz de enviar pedidos para fornecer aos clientes suas compras. A data de envio não pode ser anterior à data do pedido. | Baixa. Está regra nunca deve ser alterada. |
+| 3  | Regras de negócios: O vendedor pode dar descontos aos clientes para promover a satisfação do cliente. apenas clientes antigos podem receber um desconto. O desconto também é de no máximo 10% em todas as compras. | Alta. Cada loja usa regras diferentes. |
+| 4  | Regra de negócios:<br/> Se o CPF não tiver restrições e a operadora indicar que o cartão tem limite disponível, liberar a compra. | Baixa. Esta regra nunca deve ser alterada. |
+| 5  | Regra de negócios:<br/> Se a peça pesar entre 999,9 Kg e 1000kg será realizada uma entrega especial para o local desejado do comprador | Alta. Esta regra pode ser alterada caso a loja decida adotar outro método de entrega. |
 #
 
 
