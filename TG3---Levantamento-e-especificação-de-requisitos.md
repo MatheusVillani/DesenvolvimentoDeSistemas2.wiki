@@ -105,7 +105,7 @@ Especificação suplementar do sistema, visando o entendimento e suas funcionali
 | -- | ----- | ------------ |
 | 1  | Regras de negócios:<br/>O usuário só pode realizar negócios com o fornecedor da região. Ele também pode fazer compras de forma independente até uma determinada quantia. | Média. Está regra pode ser alterada caso a loja se responsabilize pelos processos |
 | 2  | Regra de negócios:<br/>A loja deve ser capaz de enviar pedidos para fornecer aos clientes suas compras. A data de envio não pode ser anterior à data do pedido. | Baixa. Está regra nunca deve ser alterada. |
-| 3  | Regras de negócios: O vendedor pode dar descontos aos clientes para promover a satisfação do cliente. Apenas clientes antigos podem receber um desconto. O desconto também é de no máximo 10% em todas as compras. | Alta. Cada loja usa regras diferentes. |
+| 3  | Regras de negócios:<br/> O vendedor pode dar descontos aos clientes para promover a satisfação do cliente. Apenas clientes antigos podem receber um desconto. O desconto também é de no máximo 10% em todas as compras. | Alta. Cada loja usa regras diferentes. |
 | 4  | Regra de negócios:<br/> Se o CPF não tiver restrições e a operadora indicar que o cartão tem limite disponível, liberar a compra. | Baixa. Esta regra nunca deve ser alterada. |
 | 5  | Regra de negócios:<br/> Se a peça pesar entre 999,9 Kg e 1000kg será realizada uma entrega especial para o local desejado do comprador | Alta. Esta regra pode ser alterada caso a loja decida adotar outro método de entrega. |
 #
