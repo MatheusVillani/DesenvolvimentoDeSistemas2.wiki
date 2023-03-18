@@ -31,7 +31,29 @@ O sistema deve emitir a nota fiscal caso seja realizada uma compra.
 #
 #### Requisitos Não Funcionais ####
 **Usabilidade**
-O sistema deve ser 
+* O sistema deve ser acessível em diferentes aparelhos como celular, tablets, computadores etc.
+* O sistema deve ser fácil de usar e entender.
+* O sistema deve ter inicialmente pequenas instruções de como usa-lo.
+* O tempo do carregamento do modelo deve durar no máximo 5 segundos.
+
+**Segurança**
+* O sistema deve ser protegido contra acesso não autorizado.
+* O sistema não permitirá cache de cartão para compra.
+* A cada mês a senha do usuário será expirada e precisará ser renovada.
+* Necessita-se de credenciais seguras para acessar o sistema e suas informações.
+
+**Desempenho**
+* O tempo de carregamento de cada aba do sistema deve ser de no máximo 3 segundos.
+* O sistema deve ser capaz de suportar um grande número de usuários.
+* O sistema deve gerenciar com facilidade uma grande quantia de dados.
+* O sistema deve estar disponível 24hrs.
+
+**Confiabilidade**
+* O pagamento pelo sistema deve ser seguro e confiável.
+* O sistema deve ser atualizado no mínimo a cada ano.
+
+
+
 
 
 
